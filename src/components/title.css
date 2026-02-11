@@ -4,7 +4,7 @@
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    margin-top: 75px;
+   
     align-self: center;
 }
 .title{
@@ -20,4 +20,12 @@ line-height: normal;
     font-style: normal;
     font-weight: 700;
     line-height: normal;
+}
+.title11{
+    width: 318px;
+height: 458px;
+display: flex;
+flex-direction: column;
+gap: 13px;
+margin-top: 75px;
 }

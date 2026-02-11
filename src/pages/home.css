@@ -35,14 +35,15 @@ nav {
     width: 322px;
     height: auto;
 }
-main{
+main {
     display: flex;
     flex-direction: row;
     background: #F0F0F0;
-    width: 100vw;
+    width: 100%; 
     margin-top: 72px;
     justify-content: space-between;
 }
+
 .div1{
     width: 23.5%;
 height: auto;
@@ -96,4 +97,28 @@ margin-top: 2px;
     display: flex;
     flex-direction: row;
     justify-content: space-between;
+}
+.rightdiv{
+    width: 332px;
+    height: 703px;
+    margin-top: 17px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+ margin-right: 6px; 
+}
+.lastdiv{
+    width: 332px;
+    height: 454px;
+    display: flex;
+    flex-direction: column;
+    margin-top: 8px;
+}
+.twitchdiv{
+    width: 292px;
+  
+    display: flex;
+    margin-top: 11px;
+    flex-direction: column;
+    gap: 20px;
 }

@@ -9,6 +9,8 @@ import Uxui from '../components/uxui'
 import Profile from '../components/profile'
 import Comment from '../components/comment'
 import Post from '../components/post'
+import Addfriend from '../components/addfriend'
+import Twitch from '../components/twitch'
 const Home = () => {
     return ( <>
     <body>
@@ -31,13 +33,16 @@ const Home = () => {
                         <Watch />
                         <Watch />
                     </div>
-                    <Title />
+                    <div className='title11'>
+                          <Title />
                     <div className='divux'>
                         <Uxui />
                         <Uxui />
                         <Uxui />
                         <Uxui />
                     </div>
+                    </div>
+                  
             </div>
            <div className='divm'>
                 <div className='profilesdiv'>
@@ -51,8 +56,23 @@ const Home = () => {
                 </div>
                 <Comment />
                 <Post />
+                <Post />
+                <Post />
            </div>
-           
+           <div className='rightdiv'>
+            <Title />
+            <Addfriend />
+            <Addfriend />
+            <div className='lastdiv'>
+                <Title />
+                <div className='twitchdiv'>
+                    <Twitch />
+                    <Twitch />
+                    <Twitch />
+                    <Twitch />
+                </div>
+            </div>
+           </div>
         </main>
     </body>
     </> );
