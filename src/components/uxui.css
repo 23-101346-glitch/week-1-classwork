@@ -1,0 +1,22 @@
+.uxuidiv{
+    width: 317px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 2px;
+}
+.uxuipic{
+    width: 50px;
+    height: 50px;
+    border-radius: 4px;
+    background-image: url(../assets/ux_ui.png);
+}
+.uxuitext{
+    color: #000;
+    font-size: 17px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+}

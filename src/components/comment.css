@@ -1,0 +1,80 @@
+.divv{
+    width: 710px;
+    height: 128px;
+    border-radius: 7px;
+    background: #FFF;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.woymdiv{
+    width: 665px;
+    height: 40px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+}
+.pfpp{
+    width: 40px;
+height: 40px;
+background-image: url(../assets/woympfp.svg);
+}
+.cdiv{
+    width: 617px;
+height: 40px;
+border-radius: 31px;
+background: #F0F2F5;
+display: flex;
+align-items: center;
+}
+.h11{
+    color: #65676B;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    margin-left: 13px;
+    line-height: normal;
+}
+.line{
+    width: 655px;
+    height: 1px;
+    stroke-width: 1px;
+    background-color: #E4E6EB; 
+    margin-top: 24px;
+}
+
+.ldiv{
+    width: 565px;
+    height: 25px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 11px;
+}
+.livevideo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    flex-direction: row;
+}
+.svg{
+    width: 29px;
+height: 21.091px;
+background-image: url(../assets/livevideo.png);
+}
+.svg1{
+    width: 24px;
+height: 24px;
+background-image: url(../assets/phots.svg);
+}
+.svg2{  background-image: url(../assets/emoji.svg);}
+.livetext{
+    color: #65676B;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}

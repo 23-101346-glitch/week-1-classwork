@@ -1,0 +1,78 @@
+.postdiv{
+    width: 710px;
+    height: 503px;
+    border-radius: 7px;
+    background: #FFF;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.profiledivp{
+    width: 681px;
+height: 52px;
+display: flex;
+align-items: center;
+flex-direction: row;
+
+}
+.pfp11{
+    width: 40px;
+height: 40px;
+background-image: url(../assets/postpfp.svg);
+}
+.pname{
+    width: 98px;
+    height: 33px;
+    display: flex;
+    flex-direction: column;
+    margin-left: 3px;
+}
+.name1{
+    color: #000;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+.datediv{
+    width: 37px;
+    height: 15px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+.date{
+    color: #888;
+font-size: 13px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+}
+.dot{
+width: 2px;
+height: 2px;
+background-image: url(../assets/dot.svg);
+}
+.globe{
+    width: 11px;
+    height: 11px;
+    background-image: url(../assets/globe.svg);
+}
+.dots{
+    color: #000;
+
+font-size: 30px;
+font-style: normal;
+font-weight: 700;
+margin-left: 518px;
+line-height: normal;
+}
+.postimg{
+    width: 685px;
+height: 433px;
+border-radius: 7px;
+background-image: url(../assets/postt.jpg);
+display: flex;
+align-self: center;
+}
